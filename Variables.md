@@ -1,4 +1,5 @@
 |$v-font-family|"Source Sans Pro", sans-serif|Font Family|  
+|-|-|-|
 |$v-font-weight|400|Default Font Weight|  
 |$v-unit-size|45px|Valo Unit Size Weight|  
 |$v-focus-color|#0072C6|-|  
