@@ -1,8 +1,9 @@
-|$v-font-family|"Source Sans Pro", sans-serif|Font Family|  
+|Variable|Default Valuie|Note|
 |-|-|-|
-|$v-font-weight|400|Default Font Weight|  
-|$v-unit-size|45px|Valo Unit Size Weight|  
-|$v-focus-color|#0072C6|-|  
+|$v-font-family|"Source Sans Pro", sans-serif|Font Family|
+|$v-font-weight|400|Default Font Weight|
+|$v-unit-size|45px|Valo Unit Size Weight|
+|$v-focus-color|#0072C6|-|
 |$v-error-indicator-color|#d32f2f|
 |$v-friendly-color|#4caf50|-|
 |$mat-background-color|#fafafa|-|
