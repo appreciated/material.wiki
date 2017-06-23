@@ -12,7 +12,7 @@
 |$mat-card-font-color|valo-font-color($mat-card-color, 1.0)|The font color for all cards|
 |$mat-card-font-color|valo-font-color($mat-card-color, 1.0)|The padding for all cards which have not the style card-no-padding|
 |$mat-card-padding|20px||
-|$mat-custom-color|$v-focus-color|The color which shall be applied to all supported components with the style custom|
+|$mat-custom-color|$v-focus-color|color for components with the style custom|
 |$v-app-background-color|$mat-background-color||
 |$v-background-color|$mat-card-color||
 |$v-shadow|$z-depth-1||
