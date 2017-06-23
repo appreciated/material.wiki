@@ -1,7 +1,7 @@
 ````
-$v-font-family: "Source Sans Pro", sans-serif !default;
-$v-font-weight: 400 !default;
-$v-unit-size: 45px !default;
+$v-font-family: "Source Sans Pro", sans-serif !default; // Font Family
+$v-font-weight: 400 !default; // Default Font Weight
+$v-unit-size: 45px !default; // Valo Unit Size Weight
 $v-focus-color: #0072C6 !default;
 $v-error-indicator-color: #d32f2f !default;
 $v-friendly-color: #4caf50 !default;
