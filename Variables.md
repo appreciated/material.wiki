@@ -7,10 +7,10 @@
 |$v-error-indicator-color|#d32f2f|
 |$v-friendly-color|#4caf50||
 |$mat-background-color|#fafafa||
-|$mat-window-color|lighten($mat-card-color, 3%)|The background color for all windows|
-|$mat-card-color|lighten($mat-background-color, 9%)|The background color for all cards|
-|$mat-card-font-color|valo-font-color($mat-card-color, 1.0)|The font color for all cards|
-|$mat-card-font-color|valo-font-color($mat-card-color, 1.0)|The padding for all cards which have not the style card-no-padding|
+|$mat-window-color|lighten($mat-card-color, 3%)|The background color for windows|
+|$mat-card-color|lighten($mat-background-color, 9%)|The background color for cards|
+|$mat-card-font-color|valo-font-color($mat-card-color, 1.0)|The font color for cards|
+|$mat-card-font-color|valo-font-color($mat-card-color, 1.0)|The padding for cards|
 |$mat-card-padding|20px||
 |$mat-custom-color|$v-focus-color|color for components with the style custom|
 |$v-app-background-color|$mat-background-color||
