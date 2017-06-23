@@ -1,0 +1,11 @@
+Creating a Card with a Label
+
+````
+HorizontalLayout layout = new HorizontalLayout();
+layout.addStyleName(MaterialTheme.CARD_1);
+Label label = new Label("test");
+label.setHeight(30, Unit.PIXELS);
+label.setWidth(100, Unit.PIXELS);
+layout.addComponent(label);
+layout.setMargin(true);
+````
