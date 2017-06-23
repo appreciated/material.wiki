@@ -7,9 +7,9 @@
 |$v-error-indicator-color|#d32f2f|
 |$v-friendly-color|#4caf50||
 |$mat-background-color|#fafafa||
-|$mat-window-color|lighten($mat-card-color, 3%)|background color for windows|
-|$mat-card-color|lighten($mat-background-color, 9%)|background color for cards|
-|$mat-card-font-color|valo-font-color($mat-card-color, 1.0)|font color for cards|
+|$mat-window-color|lighten($mat-card-color, 3%)|background for windows|
+|$mat-card-color|lighten($mat-background-color, 9%)|background for cards|
+|$mat-card-font-color|valo-font-color($mat-card-color, 1.0)|font for cards|
 |$mat-card-font-color|valo-font-color($mat-card-color, 1.0)|padding for cards|
 |$mat-card-padding|20px||
 |$mat-custom-color|$v-focus-color|stylename custom|
