@@ -5,9 +5,9 @@
 |$v-error-indicator-color|#d32f2f|
 |$v-friendly-color|#4caf50|-|
 |$mat-background-color|#fafafa|-|
-|$mat-card-color| lighten( $mat-background-color, 9%)|-|
-|$mat-window-color| lighten( $mat-card-color, 3%)|-|
-|$mat-card-font-color| valo-font-color($mat-card-color, 1.0)|-|
+|$mat-card-color|lighten( $mat-background-color, 9%)|-|
+|$mat-window-color|lighten( $mat-card-color, 3%)|-|
+|$mat-card-font-color|valo-font-color($mat-card-color, 1.0)|-|
 |$mat-card-padding|20px|
 |$mat-custom-color|$v-focus-color|
 |$v-app-background-color|$mat-background-color|
