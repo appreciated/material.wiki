@@ -2,7 +2,7 @@ Since the Material Theme relies on the Valo theme engine, you are able to use al
 
 Although Valo is a great engine and allows to easily customize the look, abstraction always comes with limitations at some point. This theme is such a extensive Valo modification that in the end there isn't much left of the original features. To compensate for that, alternative variables were introduced. 
 
-A list of the [Variables](https://github.com/appreciated/material/wiki/SCSS-Variables) that are still available.
+A list of the [SCSS-Variables](https://github.com/appreciated/material/wiki/SCSS-Variables) that are still available.
 
 - [Material](https://github.com/appreciated/material/wiki/Material)
 
