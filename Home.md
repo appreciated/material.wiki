@@ -1,4 +1,4 @@
-Since the Material Theme relies on the Valo theme engine, you are able to use all style names that are presented in the [Valo Theme](https://demo.vaadin.com/valo-theme/#!common). 
+The Material Theme relies on the Valo theme engine, this mean you are able to use all style names that are presented in the [Valo Theme](https://demo.vaadin.com/valo-theme/#!common). 
 
 Although Valo is a great engine and allows to easily customize the look, abstraction always comes with limitations at some point. This theme is such a extensive Valo modification that in the end there isn't much left of the original features. To compensate for that, alternative variables were introduced. 
 
