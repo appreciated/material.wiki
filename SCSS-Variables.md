@@ -1,3 +1,5 @@
+The following SCSS variables can mo
+
 |Variable|Default Value|Note|
 |-|-|-|
 |$v-font-family|"Source Sans Pro", sans-serif|Font Family|
@@ -27,10 +29,3 @@
 |$h4-fontsize|1.5rem||
 |$h5-fontsize|1.2rem||
 |$h6-fontsize|1rem||
-|$z-depth-0|*||
-|$z-depth-1|*||
-|$z-depth-1-5|*||
-|$z-depth-2|*||
-|$z-depth-3|*||
-|$z-depth-4|*||
-|$z-depth-5|*||
