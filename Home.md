@@ -4,6 +4,8 @@ Although Valo is a great engine and allows to easily customize the look, abstrac
 
 A list of the [SCSS-Variables](https://github.com/appreciated/material/wiki/SCSS-Variables) that are still available.
 
+A list of the  [Java Style Names](https://github.com/appreciated/material/wiki/Java-Style-Names) which can be added.
+
 - [Material](https://github.com/appreciated/material/wiki/Material)
 
 A list of the customizations by component:
