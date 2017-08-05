@@ -1,3 +1,5 @@
+This Wiki is currently under construction. 
+
 The Material Theme relies on the Valo theme engine, this mean you are able to use all style names that are presented in the [Valo Theme](https://demo.vaadin.com/valo-theme/#!common). 
 
 Valo is a great engine and allows to easily customize the look of all components in many ways. Material design and  Valo don't really play well together. This theme is such a heavy modification of Valo that in the end there isn't much left of the original features anymore.  
