@@ -8,11 +8,9 @@ To show what is left of Valo's variables, and what else can be done to archive d
 - [SCSS-Variables](https://github.com/appreciated/material/wiki/SCSS-Variables).
 - [Java Style Names](https://github.com/appreciated/material/wiki/Java-Style-Names).
 
-### Variables
+Also the Valo styles did not allow it to cover all features that material design brings. Which made it necessary to create additional styles. You can still use all of the Valo styles shown in the [Valo Theme](https://demo.vaadin.com/valo-theme/#!common), the additional styles are listed below.
 
-- [Material](https://github.com/appreciated/material/wiki/Material)
-
-A list of the customizations by component:
+### Components 
 - [Button](https://github.com/appreciated/material/wiki/Button)
 - [Label](https://github.com/appreciated/material/wiki/Label)
 - [MenuBar](https://github.com/appreciated/material/wiki/MenuBar)
