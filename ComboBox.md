@@ -11,15 +11,15 @@ Create the ComboBox as follows
 
 #### Code Example Vaadin 8 only
 ````
-ComboBox<String> combobox = new ComboBox<>("Click Me!");
+ComboBox<String> combobox = new ComboBox<>();
 // Take one of the constants from below
 combobox.addStyleNames(JAVA_CONSTANT1, JAVA_CONSTANT2); 
 // Now you can add the Button to your View
 ````
 
-#### Code Example Vaadin 7 & 8
+#### Code Example Vaadin 7
 ````
-ComboBox<String> combobox = new ComboBox<>("Click Me!");
+ComboBox combo = new ComboBox();
 // Take one of the constants from below
 combobox.addStyleNames(JAVA_CONSTANT1, JAVA_CONSTANT2); 
 // Now you can add the Button to your View
