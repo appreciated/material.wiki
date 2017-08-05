@@ -14,6 +14,7 @@ Also the Valo styles did not allow it to cover all features that material design
 
 ### Components 
 - [Button](https://github.com/appreciated/material/wiki/Button)
+- [Cards](https://github.com/appreciated/material/wiki/Cards)
 - [Label](https://github.com/appreciated/material/wiki/Label)
 - [MenuBar](https://github.com/appreciated/material/wiki/MenuBar)
 - [ColorPicker](https://github.com/appreciated/material/wiki/ColorPicker)
