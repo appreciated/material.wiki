@@ -4,7 +4,7 @@ You can choose from a the following button styles
 
 Create the Button as follows
 
-### Code Example Vaadin 8
+### Code Example Vaadin 8 only
 ````
 Button button = new Button("Click Me!");
 // Take the constants from below
@@ -12,7 +12,7 @@ button.addStyleNames(JAVA_CONSTANT1, JAVA_CONSTANT2);
 // Now you can add the Button to your View
 ````
 
-### Code Example Vaadin 7
+### Code Example Vaadin 7 & 8
 ````
 Button button = new Button("Click Me!");
 // Take the constants from below
