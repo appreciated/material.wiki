@@ -1,5 +1,5 @@
 
-![](https://github.com/appreciated/blob/blob/master/material/cards.PNG)
+![](https://github.com/appreciated/blob/material/cards.PNG)
 
 Creating a Card with a Label
 
