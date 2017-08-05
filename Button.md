@@ -7,8 +7,9 @@ Create the Button as follows
 ### Code Example Vaadin 8
 ````
 Button button = new Button("Click Me!");
-button.addStyleNames(JAVA_CONSTANT1, JAVA_CONSTANT2); // Take the constants from below
-// Now you cann add the Button to your 
+// Take the constants from below
+button.addStyleNames(JAVA_CONSTANT1, JAVA_CONSTANT2); 
+// Now you can add the Button to your View
 ````
 
 ### Code Example Vaadin 7
@@ -16,7 +17,7 @@ button.addStyleNames(JAVA_CONSTANT1, JAVA_CONSTANT2); // Take the constants from
 Button button = new Button("Click Me!");
 // Take the constants from below
 button.addStyleName(JAVA_CONSTANT1 + " " + JAVA_CONSTANT2); // Make sure to add a " " in between every Constant
-// Now you cann add the Button to your 
+// Now you can add the Button to your View
 ````
 
 ### Raised buttons styles
