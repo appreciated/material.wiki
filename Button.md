@@ -6,7 +6,7 @@ Info
  - A "*" indicates that it should look the exact same without the "flat" style) 
  - The color of the "custom" style can be manipulated with the scss variable $mat-custom-color
 
-![](https://github.com/appreciated/blob/blob/master/light-buttons.PNG)
+![](https://github.com/appreciated/blob/blob/master/material/light-buttons.PNG)
 
 ### Creation
 Create the Button as follows
