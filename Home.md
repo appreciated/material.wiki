@@ -1,8 +1,8 @@
 The Material Theme relies on the Valo theme engine, this mean you are able to use all style names that are presented in the [Valo Theme](https://demo.vaadin.com/valo-theme/#!common). 
 
-Valo is a great engine and allows to easily customize the look of all components in many ways. Abstraction always brings limitations at some point. Material design and the features of Valo don't really play well together. This theme is such a heavy modification that in the end there isn't much left of the original Valo features anymore.  
+Valo is a great engine and allows to easily customize the look of all components in many ways. Material design and  Valo don't really play well together. This theme is such a heavy modification of Valo that in the end there isn't much left of the original features anymore.  
 
-To show what is left of Valos variables, and what else can be done to archive different looks take a look into the Material [SCSS-Variables](https://github.com/appreciated/material/wiki/SCSS-Variables). 
+To show what is left of Valo's variables, and what else can be done to archive different looks take a look into the Material [SCSS-Variables](https://github.com/appreciated/material/wiki/SCSS-Variables). 
 
 ### Variables
 - [SCSS-Variables](https://github.com/appreciated/material/wiki/SCSS-Variables).
