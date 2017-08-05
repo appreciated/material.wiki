@@ -27,9 +27,6 @@ combobox.addStyleNames(JAVA_CONSTANT1, JAVA_CONSTANT2);
 
 ### ComboBox styles
 
-    public static final String = "custom";
-    public static final String COMBOBOX_FLOATING = "floating";
-
 |Description|Java Constant|Stylename|
 |---|---|---|
 |Default| - | - |
