@@ -31,5 +31,5 @@ combobox.addStyleNames(JAVA_CONSTANT1, JAVA_CONSTANT2);
 |---|---|---|
 |Default| - | - |
 |Borderless|COMBOBOX_BORDERLESS|"borderless"
-|Round|COMBOBOX_CUSTOM |"custom"|
-|Floating Action|COMBOBOX_FLOATING |"floating"|
+|Custom Colored|COMBOBOX_CUSTOM |"custom"|
+|Floating / Elevated|COMBOBOX_FLOATING |"floating"|
