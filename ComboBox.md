@@ -27,12 +27,12 @@ combobox.addStyleNames(JAVA_CONSTANT1, JAVA_CONSTANT2);
 
 ### ComboBox styles
 
+    public static final String = "custom";
+    public static final String COMBOBOX_FLOATING = "floating";
+
 |Description|Java Constant|Stylename|
 |---|---|---|
 |Default| - | - |
-|Borderless|BUTTON_BORDERLESS|"borderless"
-|Round|BUTTON_ROUND|"round"|
-|Floating Action|BUTTON_FLOATING_ACTION|"floating-action"|
-|Border|BUTTON_BORDER|"flat"+"border"|
-|Round Border|BUTTON_ROUND + BUTTON_BORDER|"flat"+"round"+"border"|
-|Custom|BUTTON_CUSTOM|"flat" + "custom"|
+|Borderless|COMBOBOX_BORDERLESS|"borderless"
+|Round|COMBOBOX_CUSTOM |"custom"|
+|Floating Action|COMBOBOX_FLOATING |"floating"|
