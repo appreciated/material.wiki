@@ -2,7 +2,7 @@
 
 ### Styles
 
-You can choose from a the following ComboBox styles 
+You can choose from the following ComboBox styles 
 
 ![](https://github.com/appreciated/blob/blob/master/material/combobox.PNG)
 
