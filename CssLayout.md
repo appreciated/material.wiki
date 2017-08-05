@@ -34,5 +34,5 @@ group.addComponent(...);
 |Description|Java Constant|Stylename|
 |---|---|---|
 |Default|LAYOUT_COMPONENT_GROUP|"v-component-group"|
-|Default|LAYOUT_COMPONENT_GROUP_FLAT|"v-component-group flat"|
-|Default|LAYOUT_COMPONENT_GROUP_MATERIAL|"v-component-group material"|
+|Flat|LAYOUT_COMPONENT_GROUP_FLAT|"v-component-group flat"|
+|Material|LAYOUT_COMPONENT_GROUP_MATERIAL|"v-component-group material"|
