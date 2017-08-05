@@ -1,12 +1,10 @@
-To use cards you can use any layout but make sure it has enough margin to present the elevation. 
+To create cards you can use any Vaadin Layout and one of the listed styles add the bottom. Make sure it has enough padding to present the shadow of the elevation. 
 
-You can 
+Adding the style "ripple" will result in having the typical material "dripping" effect when clicking on the card.
 
 ![](https://github.com/appreciated/blob/blob/master/material/cards.PNG?raw=true)
 
-Creating a Card with a Label
-
-
+### Creating a Card
 
 ````
 HorizontalLayout layout = new HorizontalLayout();
