@@ -2,22 +2,33 @@ You can choose from a the following button styles
 
 ![](https://github.com/appreciated/blob/blob/master/light-buttons.PNG)
 
-    public static final String  = "round";
-    public static final String  = "flat";
-    public static final String  = "floating-action";
-    public static final String  = "border";
-    public static final String  = "custom";
+Create the Button as follows
+
+### Code Example Vaadin 8
+````
+Button button = new Button("Click Me!");
+button.addStyleNames(JAVA_CONSTANT1, JAVA_CONSTANT2); // Take the constants from below
+// Now you cann add the Button to your 
+````
+
+### Code Example Vaadin 7
+````
+Button button = new Button("Click Me!");
+// Take the constants from below
+button.addStyleName(JAVA_CONSTANT1 + " " + JAVA_CONSTANT2); // Make sure to add a " " in between every Constant
+// Now you cann add the Button to your 
+````
 
 ### Raised buttons styles
 
 |Description|Stylename|Java Constant|
 |---|---|---|
 |Default| - | - |
-||BUTTON_ROUND|   |
-||BUTTON_FLAT|   |
-||BUTTON_FLOATING_ACTION|   |
-||BUTTON_BORDER|   |
-||BUTTON_CUSTOM|   |
+|Round|BUTTON_ROUND|"round"|
+|Floating Action|BUTTON_FLOATING_ACTION|"floating-action"|
+|Border|BUTTON_BORDER|"flat"+"border"|
+|Round Border|BUTTON_ROUND + BUTTON_BORDER|"flat"+"round"+"border"|
+|Custom|BUTTON_CUSTOM|"flat" + "custom"|
 
 ### Flat buttons styles
 
@@ -25,7 +36,7 @@ You can choose from a the following button styles
 |---|---|---|
 |Default|BUTTON_FLAT|"flat"|
 |Round|BUTTON_FLAT + BUTTON_ROUND|"flat"+"round"|
-|Floating Action|BUTTON_FLAT + BUTTON_FLOATING_ACTION|"flat"+"round"|
+|Floating Action|BUTTON_FLAT + BUTTON_FLOATING_ACTION|"flat"+"floating-action"|
 |Border|BUTTON_FLAT + BUTTON_BORDER|"flat"+"border"|
 |Round Border|BUTTON_FLAT + BUTTON_ROUND + BUTTON_BORDER|"flat"+"round"+"border"|
 |Custom|BUTTON_FLAT + BUTTON_CUSTOM|"flat" + "custom"|
