@@ -25,6 +25,7 @@ button.addStyleName(JAVA_CONSTANT1 + " " + JAVA_CONSTANT2); // Make sure to add 
 |Description|Stylename|Java Constant|
 |---|---|---|
 |Default| - | - |
+|Borderless|BUTTON_BORDERLESS|"borderless"
 |Round|BUTTON_ROUND|"round"|
 |Floating Action|BUTTON_FLOATING_ACTION|"floating-action"|
 |Border|BUTTON_BORDER|"flat"+"border"|
