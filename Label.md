@@ -20,4 +20,7 @@ label.addStyleNames(JAVA_CONSTANT1, JAVA_CONSTANT2);
 |Description|Java Constant|Stylename|
 |---|---|---|
 |Default| - | - |
-|Borderless|LABEL_BORDERLESS|"borderless"|
+|Default|LABEL_SUCCESS|"success"|
+|Default|LABEL_FAILURE|"failure"|
+|Default|LABEL_SUCCESS + LABEL_BORDERLESS|"success" + "borderless"|
+|Default|LABEL_FAILURE + LABEL_BORDERLESS|"failure" + "borderless"|
