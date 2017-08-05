@@ -3,7 +3,7 @@
 You can choose from a the following button styles 
 
 Info 
- - "*" indicates that it should look the exact same without the "flat" style) 
+ - A "*" indicates that it should look the exact same without the "flat" style) 
  - The color of the "custom" style can be manipulated with the scss variable $mat-custom-color
 
 ![](https://github.com/appreciated/blob/blob/master/light-buttons.PNG)
