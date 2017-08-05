@@ -29,7 +29,7 @@ button.addStyleName(JAVA_CONSTANT1 + " " + JAVA_CONSTANT2); // Make sure to add 
 
 ### Raised buttons styles
 
-|Description|Stylename|Java Constant|
+|Description|Java Constant|Stylename|
 |---|---|---|
 |Default| - | - |
 |Borderless|BUTTON_BORDERLESS|"borderless"
