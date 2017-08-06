@@ -1,6 +1,6 @@
 This Wiki is currently still under construction. 
 
-The Material Theme relies on the Valo theme engine, this mean you are able to use all style names that are presented in the [Valo Theme](https://demo.vaadin.com/valo-theme/#!common). But you shouldn't use all the variables shown in the Valo API.
+The Material Theme relies on the Valo theme engine, this means you are able to use all style names that are presented in the [Valo Theme](https://demo.vaadin.com/valo-theme/#!common). But you shouldn't use all the scss variables shown in the Valo API to manipulate the Material Theme.
 
 To show what is left of Valo's variables, and what else can be done to archive different looks take a look into the Material [SCSS-Variables](https://github.com/appreciated/material/wiki/SCSS-Variables). 
 
