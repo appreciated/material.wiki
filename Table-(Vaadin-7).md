@@ -1,23 +1,22 @@
 ### Styles
 
-You can choose from the following MenuBar styles 
+You can choose from the following Table styles 
 
 ![](https://github.com/appreciated/blob/blob/master/material/table.PNG?raw=true)
 
 ### Creation
-Create the MenuBar as follows
+Create the Table as follows
 
-#### Code Example Vaadin 8 and 7
+#### Code Vaadin 7
 ````
-MenuBar menubar = new MenuBar();
+Table table = new Table();
 // Take one of the constants from below
-menubar.addStyleName(JAVA_CONSTANT); 
+table.addStyleName(JAVA_CONSTANT); 
 ````
 
-### MenuBar styles
+### Table styles
 
 |Description|Java Constant|Stylename|
 |---|---|---|
 |Default| - | - |
-|Borderless|TEXTFIELD_BORDERLESS|"borderless"|
-|Custom Colored|TEXTFIELD_CUSTOM|"custom"|
+|Borderless|TABLE_BORDERLESS|"borderless"|
