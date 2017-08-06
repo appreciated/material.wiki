@@ -2,7 +2,7 @@
 
 You can choose from the following DateField styles 
 
-![](https://github.com/appreciated/blob/blob/master/material/datefield.PNG)
+![](https://github.com/appreciated/blob/blob/master/material/inline-date-field%20and%20inline-date-time-field.PNG?raw=true)
 
 ### Creation
 Create the DateField as follows
