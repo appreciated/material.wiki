@@ -20,7 +20,7 @@ The Valo styles did not allow it to cover many features that material design nee
 - [CssLayout](https://github.com/appreciated/material/wiki/CssLayout)
 - [TextField](https://github.com/appreciated/material/wiki/TextField)
 - [DateField](https://github.com/appreciated/material/wiki/DateField)
-- [InlineDateField](https://github.com/appreciated/material/wiki/DateInlineField)
+- [InlineDateField](https://github.com/appreciated/material/wiki/InlineDateField)
 - [ComboBox](https://github.com/appreciated/material/wiki/ComboBox)
 
 ### TODO
