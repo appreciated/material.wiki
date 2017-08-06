@@ -1,4 +1,4 @@
-1. Update your pom.xml
+ 1. Update your pom.xml
 ````
 <dependency>
   <groupId>com.github.appreciated</groupId>
@@ -7,14 +7,14 @@
 </dependency>
 ````
 
-2. Run a Maven install goal (pending on the IDE you are using this differs)
+ 2. Run a Maven install goal (pending on the IDE you are using this differs)
 
 Console
 ````
 mvn install
 ````
 
-3. Edit your Theme (usually located at <Project Path>/src/main/webapp/VAADIN/themes/<mytheme>/<mytheme>.scss)
+ 3. Edit your Theme (usually located at <Project Path>/src/main/webapp/VAADIN/themes/<mytheme>/<mytheme>.scss)
 
 Note: It is fine to remove the Valo import since the Material Theme will include it anyways
 ````
