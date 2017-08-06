@@ -25,6 +25,8 @@ The Valo styles did not allow it to cover many features that material design has
 - [Upload](https://github.com/appreciated/material/wiki/Upload)
 - [MenuBar](https://github.com/appreciated/material/wiki/MenuBar)
 - [ColorPicker](https://github.com/appreciated/material/wiki/ColorPicker)
+
+// TODO
 - [Table](https://github.com/appreciated/material/wiki/Table-(Vaadin-7))
 - [Grid](https://github.com/appreciated/material/wiki/Grid)
 
