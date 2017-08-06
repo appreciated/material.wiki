@@ -10,9 +10,7 @@ $mat-custom-color: #009688;
 @mixin mytheme {
   @include material;
 }
-
 ````
-
 
 |Variable|Default Value|Note|
 |-|-|-|
