@@ -17,9 +17,11 @@ Also the Valo styles did not allow it to cover all features that material design
 - [Button](https://github.com/appreciated/material/wiki/Button)
 - [Cards](https://github.com/appreciated/material/wiki/Cards)
 - [Label](https://github.com/appreciated/material/wiki/Label)
-- [MenuBar](https://github.com/appreciated/material/wiki/MenuBar)
-- [ColorPicker](https://github.com/appreciated/material/wiki/ColorPicker)
 - [CssLayout](https://github.com/appreciated/material/wiki/CssLayout)
 - [TextField](https://github.com/appreciated/material/wiki/TextField)
 - [DateField](https://github.com/appreciated/material/wiki/DateField)
 - [ComboBox](https://github.com/appreciated/material/wiki/ComboBox)
+
+### TODO
+- [MenuBar](https://github.com/appreciated/material/wiki/MenuBar)
+- [ColorPicker](https://github.com/appreciated/material/wiki/ColorPicker)
