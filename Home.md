@@ -1,4 +1,4 @@
-This Wiki is currently still under construction. 
+This Wiki is the Wiki to the [Vaadin Addon Material](https://vaadin.com/directory#!addon/material) and is currently still under construction. 
 
 The Material Theme relies on the Valo theme engine, this means you are able to use all style names that are presented in the [Valo Theme](https://demo.vaadin.com/valo-theme/#!common). But you shouldn't use all the scss variables shown in the Valo API to manipulate the Material Theme.
 
