@@ -32,6 +32,8 @@ $v-focus-color: #00BCD4;
 ````
 
 #### 4. Compile the theme by running a maven goal
+
+Console
 ````
 mvn vaadin:compile-theme
 ````
