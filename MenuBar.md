@@ -1,16 +1,16 @@
 
 ### Styles
 
-You can choose from the following TextField styles 
+You can choose from the following MenuBar styles 
 
 ![](https://raw.githubusercontent.com/appreciated/blob/master/material/menu-bar.PNG)
 
 ### Creation
-Create the TextField as follows
+Create the MenuBar as follows
 
 #### Code Example Vaadin 8 and 7
 ````
-TextField textfield = new TextField();
+MenuBar menubar = new MenuBar();
 // Take one of the constants from below
 textfield.addStyleName(JAVA_CONSTANT); 
 ````
@@ -20,6 +20,5 @@ textfield.addStyleName(JAVA_CONSTANT);
 |Description|Java Constant|Stylename|
 |---|---|---|
 |Default| - | - |
-|Borderless|TEXTFIELD_BORDERLESS|"borderless"
+|Borderless|TEXTFIELD_BORDERLESS|"borderless"|
 |Custom Colored|TEXTFIELD_CUSTOM|"custom"|
-|Floating / Elevated|TEXTFIELD_FLOATING|"floating"|
