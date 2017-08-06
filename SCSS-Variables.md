@@ -14,7 +14,7 @@ The following SCSS variables can mo
 |$mat-card-font-color|valo-font-color($mat-card-color, 1.0)|font for cards|
 |$mat-card-font-color|valo-font-color($mat-card-color, 1.0)|padding for cards|
 |$mat-card-padding|20px||
-|$mat-custom-color|$v-focus-color|stylename custom|
+|$mat-custom-color|$v-focus-color|color for all fields and components that support custom|
 |$v-app-background-color|$mat-background-color||
 |$v-background-color|$mat-card-color||
 |$v-shadow|$z-depth-1||
