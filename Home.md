@@ -12,7 +12,7 @@ To show what is left of Valo's variables, and what else can be done to archive d
 - [Java Style Names](https://github.com/appreciated/material/wiki/Java-Style-Names).
 
 ### Components 
-The Valo styles did not allow it to cover many features that material design need. Which made it necessary to create additional styles. You can still use all of the Valo styles shown in the [Valo Theme](https://demo.vaadin.com/valo-theme/#!common), the additional styles for the Vaadin components are listed below.
+The Valo styles did not allow it to cover many features that material design has. This made it necessary to create additional styles valo does not have. You can still use all of the Valo styles shown in the [Valo Theme](https://demo.vaadin.com/valo-theme/#!common), additional styles for Vaadin components are listed below.
 
 - [Button](https://github.com/appreciated/material/wiki/Button)
 - [Cards](https://github.com/appreciated/material/wiki/Cards)
