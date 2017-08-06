@@ -12,10 +12,10 @@ Create the MenuBar as follows
 ````
 MenuBar menubar = new MenuBar();
 // Take one of the constants from below
-textfield.addStyleName(JAVA_CONSTANT); 
+menubar.addStyleName(JAVA_CONSTANT); 
 ````
 
-### TextField styles
+### MenuBar styles
 
 |Description|Java Constant|Stylename|
 |---|---|---|
