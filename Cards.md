@@ -23,11 +23,11 @@ layout.addComponent(new Label("I contain text"));
 |Card with a 4 Elevation|CARD_4|"card-4"|
 |Card with a 5 Elevation|CARD_5|"card-5"|
 |Card with a varying Elevation level on hovering *|CARD_HOVERABLE|"card-hoverable"|
-|Card with a ripple effect when clicking|RIPPLE|"ripple"|
+|Card with a ripple effect (Can be combined with any other style)|RIPPLE|"ripple"|
 
 * Note: on mobile devices instead of :hover, :active will cause the change in elevation  
 
 ### Cards without default Padding
 |Description|Java Constant|Stylename|
 |---|---|---|
-|Card without default Padding|CARD_NO_PADDING|"card-no-padding"|
+|Card without default Padding (Can be combined with any other card-* style)|CARD_NO_PADDING|"card-no-padding"|
