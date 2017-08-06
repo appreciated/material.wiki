@@ -1,4 +1,18 @@
-The following SCSS variables can mo
+The following SCSS variables can modify the appreance of the theme. To use them add them _before_ the import of the theme. 
+
+### Example
+````
+$mat-background-color: #303030;
+$v-focus-color: #00BCD4;
+$mat-custom-color: #009688;
+@import "../material/material.scss";
+
+@mixin mytheme {
+  @include material;
+}
+
+````
+
 
 |Variable|Default Value|Note|
 |-|-|-|
