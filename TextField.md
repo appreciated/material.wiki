@@ -1,6 +1,3 @@
-
-
-
 ### Styles
 
 You can choose from the following TextField styles 
