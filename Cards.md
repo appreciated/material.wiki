@@ -1,4 +1,7 @@
-To create cards you can use any Vaadin Layout and add one (or more) of the listed styles from the bottom. Make sure it has enough padding to present the shadow of the elevation. 
+To create cards you can use any Vaadin Layout, add one (or more) of the listed styles from the bottom, and then add the components the card is supposed to contain. Make sure it has enough margin (in Vaadin instead padding) to present the 
+card shadow. 
+
+Cards have by default a padding if you don't want this you can add an additional style to the elevation style, which will remove the padding (see CARD_NO_PADDING at the bottom).
 
 Adding the style "ripple" will result in having the typical material "dripping" effect when clicking on the card.
 
