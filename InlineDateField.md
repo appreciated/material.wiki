@@ -9,9 +9,9 @@ Create the DateField as follows
 
 #### Code Example Vaadin 8 and 7
 ````
-DateField datefield = new DateField();
+InlineDateField inlineDatefield = new InlineDateField();
 // Take one of the constants from below
-datefield.addStyleName(JAVA_CONSTANT); 
+inlineDatefield.addStyleName(JAVA_CONSTANT); 
 ````
 
 ### DateField styles
@@ -19,6 +19,4 @@ datefield.addStyleName(JAVA_CONSTANT);
 |Description|Java Constant|Stylename|
 |---|---|---|
 |Default| - | - |
-|Borderless|DATEFIELD_BORDERLESS|"borderless"
-|Custom Colored|DATEFIELD_CUSTOM|"custom"|
-|Floating / Elevated|DATEFIELD_FLOATING|"floating"|
+|Borderless|INLINE_DATEFIELD_BORDERLESS|"borderless"|
