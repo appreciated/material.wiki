@@ -6,6 +6,9 @@ Valo is a great engine and allows to easily customize the look of all components
 
 To show what is left of Valo's variables, and what else can be done to archive different looks take a look into the Material [SCSS-Variables](https://github.com/appreciated/material/wiki/SCSS-Variables). 
 
+### Installation
+- [Installation](https://github.com/appreciated/material/wiki/Installation)
+
 ### Variables
 - [SCSS-Variables](https://github.com/appreciated/material/wiki/SCSS-Variables).
 - [Java Style Names](https://github.com/appreciated/material/wiki/Java-Style-Names).
