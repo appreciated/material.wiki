@@ -12,6 +12,8 @@ layout.addStyleName(MaterialTheme.CARD_1);
 layout.addComponent(new Label("I contain text"));
 ````
 ### Cards with default Padding
+|Description|Java Constant|Stylename|
+|---|---|---|
 |Card with no Elevation|CARD_0|"card-0"|
 |Card with a 0.5 Elevation|CARD_0_5|"card-0-5"|
 |Card with a 1 Elevation|CARD_1|"card-1"|
@@ -24,4 +26,6 @@ layout.addComponent(new Label("I contain text"));
 |Card with a ripple effect when clicking|RIPPLE|"ripple"|
 
 ### Cards without default Padding
+|Description|Java Constant|Stylename|
+|---|---|---|
 |Card without default Padding|CARD_NO_PADDING|"card-no-padding"|
