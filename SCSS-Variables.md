@@ -1,4 +1,4 @@
-The following SCSS variables can modify the appreance of the theme. To use them add them _before_ the import of the theme. 
+The following SCSS variables can modify the appreance of the theme. To use them add them *before* the import of the theme. 
 
 ### Example
 ````
