@@ -1,4 +1,4 @@
-This Wiki is currently under construction. 
+This Wiki is currently still under construction. 
 
 The Material Theme relies on the Valo theme engine, this mean you are able to use all style names that are presented in the [Valo Theme](https://demo.vaadin.com/valo-theme/#!common). 
 
