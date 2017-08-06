@@ -15,7 +15,7 @@ Console
 mvn install
 ````
 
-#### 3. Edit your Theme  
+#### 3. Edit your Theme SCSS file
 located at `<Project Path>/src/main/webapp/VAADIN/themes/<mytheme>/<mytheme>.scss)`
 
 Note: It is fine to remove the Valo import since the Material Theme will include it anyways
