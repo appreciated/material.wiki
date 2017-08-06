@@ -22,6 +22,7 @@ The Valo styles did not allow it to cover many features that material design nee
 - [DateField](https://github.com/appreciated/material/wiki/DateField)
 - [InlineDateField](https://github.com/appreciated/material/wiki/InlineDateField)
 - [ComboBox](https://github.com/appreciated/material/wiki/ComboBox)
+- [Upload](https://github.com/appreciated/material/wiki/Upload)
 
 ### TODO
 - [MenuBar](https://github.com/appreciated/material/wiki/MenuBar)
