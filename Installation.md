@@ -8,7 +8,7 @@
 </dependency>
 ````
 
-#### 2. Run a Maven install goal (pending on the IDE you are using this differs)  
+#### 2. Install the dependency by running a Maven goal (pending on the IDE you are using this differs)  
 
 Console
 ````
@@ -30,3 +30,12 @@ $v-focus-color: #00BCD4;
   // Insert your own theme rules here
 }
 ````
+
+#### 4. Compile the theme by running a maven goal
+````
+mvn vaadin:compile-theme
+````
+
+#### 5. Redeploy/Restart your Vaadin Application if it was running before
+
+#### 6. Clean the Browser cache
