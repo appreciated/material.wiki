@@ -34,7 +34,7 @@ upload.addStyleName(JAVA_CONSTANT1 + " " + JAVA_CONSTANT2); // Make sure to add 
 |Default| - | - |
 |Borderless|UPLOAD_BORDERLESS|"borderless"
 |Round|UPLOAD_ROUND|"round"|
-|Floating Action|UPLOAD_FLOATING_ACTION|"floating-action"|
+|Floating Action|UPLOAD_FLOATING_ACTION|"floating-action-upload"|
 |Border|UPLOAD_BORDER|"flat"+"border"|
 |Round Border|UPLOAD_ROUND + UPLOAD_BORDER|"flat"+"round"+"border"|
 |Custom|UPLOAD_CUSTOM|"flat" + "custom"|
@@ -45,7 +45,7 @@ upload.addStyleName(JAVA_CONSTANT1 + " " + JAVA_CONSTANT2); // Make sure to add 
 |---|---|---|
 |Default|UPLOAD_FLAT|"flat"|
 |Round|UPLOAD_FLAT + UPLOAD_ROUND|"flat"+"round"|
-|Floating Action|UPLOAD_FLAT + UPLOAD_FLOATING_ACTION|"flat"+"floating-action"|
+|Floating Action|UPLOAD_FLAT + UPLOAD_FLOATING_ACTION|"flat"+"floating-action-upload"|
 |Border|UPLOAD_FLAT + UPLOAD_BORDER|"flat"+"border"|
 |Round Border|UPLOAD_FLAT + UPLOAD_ROUND + UPLOAD_BORDER|"flat"+"round"+"border"|
 |Custom|UPLOAD_FLAT + UPLOAD_CUSTOM|"flat" + "custom"|
