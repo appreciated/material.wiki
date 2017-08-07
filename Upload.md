@@ -6,7 +6,7 @@ Info
  - A "*" indicates that a Upload styled with this combination looks the same as another Upload style combination. 
  - The color of the "custom" style can be manipulated with the scss variable $mat-custom-color
 
-![](https://github.com/appreciated/blob/blob/master/material/light-buttons.PNG)
+![](https://github.com/appreciated/blob/blob/master/material/upload.PNG)
 
 ### Creation
 Create the Upload as follows
