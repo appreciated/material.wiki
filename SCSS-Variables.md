@@ -28,6 +28,8 @@ $mat-custom-color: #009688;
 |$mat-card-font-color|valo-font-color($mat-card-color, 1.0)|padding for cards|
 |$mat-card-padding|20px|the default card padding|
 |$mat-custom-color|$v-focus-color|color for all components that support custom|
+|$mat-button-hover-modifier|10%|determines how much the hover background color differs (in lightness and saturation) from the actual button color|
+|$mat-button-borderless-opacity|0.2|determines the transparency of the hover background color of borderless buttons|
 |$v-app-background-color|$mat-background-color||
 |$v-background-color|$mat-card-color||
 |$v-shadow|$z-depth-1||
