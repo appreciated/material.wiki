@@ -7,7 +7,7 @@
   <version>1.0.1</version>
 </dependency>
 ````
-#### [Optionally - Only if you work with Vaadin Designer](https://github.com/appreciated/material#working-with-vaadin-designer-1-or-2)
+#### 1.5 [Optionally - Only if you work with Vaadin Designer](https://github.com/appreciated/material#working-with-vaadin-designer-1-or-2)
 
 #### 2. Install the dependency by running a Maven goal (this step differs depending on the IDE you use)  
 
