@@ -8,7 +8,7 @@
 </dependency>
 ````
 
-#### 2. Install the dependency by running a Maven goal (pending on the IDE this differs)  
+#### 2. Install the dependency by running a Maven goal (this step differs depending on the IDE you use)  
 
 Console
 ````
