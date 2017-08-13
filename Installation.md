@@ -18,7 +18,7 @@ mvn install
 #### 3. Edit your Theme SCSS file
 located at `<Project Path>/src/main/webapp/VAADIN/themes/<mytheme>/<mytheme>.scss)`
 
-Note: It is fine to remove the Valo import since the Material Theme will include it anyways
+Note: You can remove the Valo import since the Material Theme includes it anyways
 ````
 $mat-background-color: #fafafa; // #fafafa for a light and #303030 for a dark theme
 $v-focus-color: #00BCD4; 
@@ -31,7 +31,7 @@ $v-focus-color: #00BCD4;
 }
 ````
 
-#### 4. Compile the theme by running a maven goal
+#### 4. Compile the theme by running a maven goal / using a IDE Plugin
 
 Console
 ````
