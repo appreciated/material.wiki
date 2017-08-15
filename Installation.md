@@ -41,4 +41,4 @@ mvn vaadin:compile-theme
 
 #### 5. Redeploy/Restart your Vaadin Application if it was running before
 
-#### 6. Clean the Browser cache
+#### 6. Clear the Browser cache before loading Vaadin Application 
