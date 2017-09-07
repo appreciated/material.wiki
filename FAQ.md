@@ -1,7 +1,6 @@
-### Is it possible to change the theme f.e. from dark to light on runtime?
+### Is it possible to have multiple themes f.e. from dark to light and change them on runtime?
 
-Yes it is! You can use a feature of Vaadin to do this. I recommend doing it the following way.
-
+Yes it is! You can use a Vaadin feature to do this. To make it possible I recommend doing it the following way.
 
 1. (Optional) To prevent code duplication you should first split your existing theme (f.e "light") into two themes (one f.e 
  "basetheme" where you can add your customization which are needed in both themes and one theme "light" where you can add the customization for the light theme only and include the "basetheme").
