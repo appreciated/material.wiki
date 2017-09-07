@@ -1,4 +1,4 @@
-### Is it possible to have multiple themes f.e. from dark to light and change them on runtime?
+### Is it possible to have multiple themes f.e. "dark" and "light" and switch between them at runtime?
 
 Yes it is! You can use a Vaadin feature to do this. To make it possible I recommend doing it the following way.
 
@@ -8,4 +8,4 @@ Yes it is! You can use a Vaadin feature to do this. To make it possible I recomm
 
 3. Compile your themes
 
-4. Change the theme via `UI::setTheme("dark")` or `UI::setTheme("light")` on runtime.
+4. Change the theme via `UI::setTheme("dark")` or `UI::setTheme("light")` at runtime.
