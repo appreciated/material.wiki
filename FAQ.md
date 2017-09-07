@@ -2,7 +2,7 @@
 
 Yes it is! You can use a Vaadin feature to do this. To make it possible I recommend doing it the following way.
 
-1. (Optional) To prevent code duplication you should first split your existing theme (f.e "light") into two themes (one f.e 
+1. (recommend) To prevent code duplication you should first split your existing theme (f.e "light") into two themes (one f.e 
  "basetheme" where you can add your customization which are needed in both themes and one theme "light" where you can add the customization for the light theme only and include the "basetheme").
 
 2. Duplicate the "light" theme and name it f.e. "dark" and apply your customizations for the dark theme.
