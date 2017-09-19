@@ -15,7 +15,7 @@ To show what is left of Valo's variables, and what else can be done to archive d
 
 ### Need further help
 - [Enter the Slack Channel](https://join.slack.com/t/vaadin-material/shared_invite/enQtMjQyOTYyMTA3NjAwLTJhNzA5ZDY3ODc3YTliYzdlODEyOTY3YzA3YmQ3NGM3MWFkMmFmZWIyZGYzZjA0NmUzNjI3ODdhN2YyYjlkMWI)
-
+- [Post an Issue on Github](https://github.com/appreciated/material/issues)
 ### Components 
 The Valo styles did not allow it to cover many features that material design has. This made it necessary to create additional styles valo does not have. You can still use all of the Valo styles shown in the [Valo Theme](https://demo.vaadin.com/valo-theme/#!common), additional styles for Vaadin components are listed below.
 
