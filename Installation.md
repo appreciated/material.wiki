@@ -4,7 +4,7 @@
 <dependency>
   <groupId>com.github.appreciated</groupId>
   <artifactId>material</artifactId>
-  <version>1.0.1</version>
+  <version>1.1.4</version>
 </dependency>
 ````
 #### 1.5 [Optional - Only if you are planning to work with the Vaadin Designer (1/2)](https://github.com/appreciated/material#working-with-vaadin-designer-1-or-2)
