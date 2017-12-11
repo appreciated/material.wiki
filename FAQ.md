@@ -11,7 +11,11 @@ Yes it is! You can use a Vaadin feature to do this. To make it possible I recomm
 4. Change the theme via `UI::setTheme("dark")` or `UI::setTheme("light")` at runtime.
 
 ### Is is possible to remove component specific stylings? 
-Yes it is but this will cause some extra code and might not work in some special scenarios. Simply add this code to you custom theme, and remove the `@import` and `@include` of the component(s) you want to style yourself. 
+Yes it is but this will cause some extra code and might not work in some special scenarios. Simply add this code to your custom theme:
+
+<details>
+<summary>Code</summary>
+
 ```
 @import "../material/variables.scss";
 @import "../valo/valo.scss";
@@ -87,3 +91,5 @@ $v-included-components: remove($v-included-components, panel);
   @include valo-panel($include-additional-styles: true);
 }
 ```
+</details>
+and remove the `@import` and `@include` of the component(s) you want to style yourself. 
