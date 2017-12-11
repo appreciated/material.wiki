@@ -10,7 +10,7 @@ Yes it is! You can use a Vaadin feature to do this. To make it possible I recomm
 
 4. Change the theme via `UI::setTheme("dark")` or `UI::setTheme("light")` at runtime.
 
-### Is is possible to remove component specific stylings? 
+### Is it possible to remove component specific stylings? 
 Yes it is but this will cause some extra code and might not work in some special scenarios. Simply add this code to your custom theme:
 
 <details>
