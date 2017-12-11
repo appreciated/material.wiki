@@ -91,5 +91,7 @@ $v-included-components: remove($v-included-components, panel);
   @include valo-panel($include-additional-styles: true);
 }
 ```
-</details>
+</details>  
+<br>
+
 and remove the `@import` and `@include` of the component(s) you want to style yourself. 
